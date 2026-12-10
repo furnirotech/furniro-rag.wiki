@@ -1,6 +1,6 @@
 # Furniro · Asistente de atención al cliente (RAG)
 
-Wiki del **departamento de I+D de Furniro**. Aquí está todo lo necesario para arrancar, entender, mejorar y medir el chatbot de atención al cliente que responde sobre el catálogo y las políticas de la tienda.
+Wiki de **Furnirotech**, el departamento de I+D de Furniro. Aquí está todo lo necesario para arrancar, entender, mejorar y medir el chatbot de atención al cliente que responde sobre el catálogo y las políticas de la tienda.
 
 El asistente se sirve como **API** (`POST /api/query`). Su primer cliente es la tienda del equipo de FullStack, pero la misma API podría venderse a otras tiendas en el futuro, cada una con su catálogo.
 
